@@ -59,12 +59,12 @@ Users can edit the course page and dictionary:
 
 *“**As a** student, **I want** to create an account using my University of Manitoba email **so that** I can securely access the platform with my institutional email.”*
 
-#### Acceptance Criteria
+ Acceptance Criteria
 
 - Given I am on the registration page, when I enter an email address that does not belong to the University of Manitoba, then I should be prevented from creating an account.
 - Given I am on the registration page, when I enter a valid University of Manitoba email address and a valid password, then my account should be created successfully.
   
-#### *Priority: High*
+*Priority: High*
 
 ### Course Provisioning
 
