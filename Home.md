@@ -70,7 +70,7 @@ Users can edit the course page and dictionary:
 
 *“**As a** student or contributor, **I want** every officially offered course to already have a baseline course page **so that** collaborative notes and discussions can begin immediately.”*
 
-#### Acceptance Criteria
+Acceptance Criteria
 
 - Given I am on the landing page, when the page loads, then I should be able to view all courses offered in the academic year.
 - Given I am on the landing page, when I click a course, then it should expand to show course-specific details found on the course catalog. 
@@ -78,38 +78,38 @@ Users can edit the course page and dictionary:
 - Given I am on a course page, when I open the sidebar, then I should be able to see links to the course details, course notes, and the course definitions.
 - Given I am on the course page, when I click on a shortcut link, then I should be redirected to that section.
 
-#### *Priority: High*
+*Priority: High*
 
 ### Section Management
 
 *“**As a** course contributor, **I want** to organize a course into structured sections or units **so that** notes and examples are grouped in a clear and intuitive hierarchy.”*
 
-#### Acceptance Criteria
+Acceptance Criteria
 
 - Given I am on a course notes page, when I am logged in, when I click “Add Section”, then I should be able to add sections.
 - Given I am on a course notes page, when I am logged in, when I click “Edit Section”, then I should be able to modify the notes.
 - Given I am on a course notes page, when I am logged in, when I click “Delete Section”, then I should be able to delete sections.
 - Given I am on a course notes page, when I am not logged in, then I can only read the notes but not modify them in any way.
 
-#### *Priority: High.*
+*Priority: High.*
 
 ### Global Search
 
 *“**As a** student, **I want** to search across courses, sections, and discussions **so that** I can quickly locate relevant definitions, examples, or answers without manually browsing each course.”*
 
-#### Acceptance Criteria
+Acceptance Criteria
 
 - Given I am on the landing page, when I click the search bar, then I should be able to type what I would like to find.
 - Given I am on the landing page, when I have entered my search query and clicked the submit button, then I should see the relevant search results.
 - Given I am on a course page, when I have entered a keyword or subject into the search bar and clicked submit, then I should see any sections, notes, or definitions related to that keyword that exist on the course page.
 
-#### *Priority: Medium*
+*Priority: Medium*
 
 ### Profile Manager
 
 *“**As a** user, **I want** to be able to view and edit my profile **so that** I can manage my account and understand my participation on the platform.”*
 
-#### Acceptance Criteria
+Acceptance Criteria
 
 - Given I am on the login page, when I click on “Forget Password,” then I should be prompted to enter my registered email address.
 - Given I provide a valid registered email, when I click “Submit,” then I should receive a reset link in my email.
@@ -117,4 +117,4 @@ Users can edit the course page and dictionary:
 - Given I set a new valid password, then my password should be updated, and I should be able to log in with the new one.
 - Given that I am on my profile page, when I click “Contribution History,” then I should see a list of my past contributions.
 
-#### *Priority: Low*
+*Priority: Low*
